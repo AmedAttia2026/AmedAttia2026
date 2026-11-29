@@ -53,10 +53,41 @@ ccna/            ccna-cyberops/    ccnp-r&s/          ccnp-enarsi/        red-ha
 (self-study)     (Netacad, NTI)    (Cisco)            (in progress)       (ITI, Nov 2026)
 ```
 
-```console
-ahmed@attia:~$ cat skills.txt
-OSPF, EIGRP, BGP, STP, HSRP/VRRP/GLBP, Port Security, DAI, Wireshark,
-Packet Tracer, Active Directory, Linux CLI, Bash, Python, Java, SQL
+<div align="center">
 
-ahmed@attia:~$ _
-```
+### Tech Stack
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0b1220,50:0e7490,100:6d28d9" alt="">
+
+<sub><b>ROUTING &amp; SWITCHING</b></sub><br>
+<img src="https://img.shields.io/badge/OSPF-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="OSPF">
+<img src="https://img.shields.io/badge/EIGRP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="EIGRP">
+<img src="https://img.shields.io/badge/BGP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="BGP">
+<img src="https://img.shields.io/badge/STP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="STP">
+<img src="https://img.shields.io/badge/HSRP%20%2F%20VRRP%20%2F%20GLBP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="HSRP / VRRP / GLBP">
+<br><br>
+
+<sub><b>NETWORK SECURITY &amp; TOOLS</b></sub><br>
+<img src="https://img.shields.io/badge/Port%20Security-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Port Security">
+<img src="https://img.shields.io/badge/DAI-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="DAI">
+<img src="https://img.shields.io/badge/Wireshark-6d28d9?style=for-the-badge&labelColor=0b1220&logo=wireshark&logoColor=white" alt="Wireshark">
+<img src="https://img.shields.io/badge/Packet%20Tracer-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Packet Tracer">
+<br><br>
+
+<sub><b>SYSTEMS</b></sub><br>
+<img src="https://img.shields.io/badge/Linux-0e7490?style=for-the-badge&labelColor=0b1220&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Ubuntu-0e7490?style=for-the-badge&labelColor=0b1220&logo=ubuntu&logoColor=white" alt="Ubuntu">
+<img src="https://img.shields.io/badge/Kali-0e7490?style=for-the-badge&labelColor=0b1220&logo=kalilinux&logoColor=white" alt="Kali">
+<img src="https://img.shields.io/badge/Active%20Directory-6d28d9?style=for-the-badge&labelColor=0b1220&logo=microsoft&logoColor=white" alt="Active Directory">
+<img src="https://img.shields.io/badge/Bash-6d28d9?style=for-the-badge&labelColor=0b1220&logo=gnubash&logoColor=white" alt="Bash">
+<br><br>
+
+<sub><b>PROGRAMMING</b></sub><br>
+<img src="https://img.shields.io/badge/Python-0e7490?style=for-the-badge&labelColor=0b1220&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Java-0e7490?style=for-the-badge&labelColor=0b1220&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/SQL-0e7490?style=for-the-badge&labelColor=0b1220" alt="SQL">
+<img src="https://img.shields.io/badge/Flutter-6d28d9?style=for-the-badge&labelColor=0b1220&logo=flutter&logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/Kotlin-6d28d9?style=for-the-badge&labelColor=0b1220&logo=kotlin&logoColor=white" alt="Kotlin">
+<br><br>
+
+</div>
