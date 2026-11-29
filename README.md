@@ -137,6 +137,11 @@ ccnp-r&s/             ccnp-enarsi/          red-hat-sysadmin-1/
 <img src="https://img.shields.io/badge/SQL-0e7490?style=for-the-badge&labelColor=0b1220" alt="SQL">
 <img src="https://img.shields.io/badge/Flutter-0e7490?style=for-the-badge&labelColor=0b1220&logo=flutter&logoColor=white" alt="Flutter">
 <img src="https://img.shields.io/badge/Kotlin-0e7490?style=for-the-badge&labelColor=0b1220&logo=kotlin&logoColor=white" alt="Kotlin">
+<img src="https://img.shields.io/badge/HTML-0e7490?style=for-the-badge&labelColor=0b1220&logo=html5&logoColor=white" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-0e7490?style=for-the-badge&labelColor=0b1220&logo=css3&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/JavaScript-0e7490?style=for-the-badge&labelColor=0b1220&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Flask-0e7490?style=for-the-badge&labelColor=0b1220&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/MongoDB-0e7490?style=for-the-badge&labelColor=0b1220&logo=mongodb&logoColor=white" alt="MongoDB">
 </p>
 
 </div>
