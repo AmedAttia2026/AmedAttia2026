@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10233b"/><stop offset=".55" stop-color="#15506a"/><stop offset="1" stop-color="#26356d"/></linearGradient>
+  <linearGradient id="waveA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#48d5d0" stop-opacity=".48"/><stop offset="1" stop-color="#3188a5" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="waveB" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#67b8d7" stop-opacity=".36"/><stop offset="1" stop-color="#5969b8" stop-opacity=".38"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#68e0d1"/><stop offset=".52" stop-color="#83cbe4"/><stop offset="1" stop-color="#a5a9f4"/></linearGradient>
+  <clipPath id="clip"><rect x="8" y="8" width="1184" height="284" rx="24"/></clipPath>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="300" fill="url(#sky)"/>
+  <ellipse cx="250" cy="65" rx="260" ry="125" fill="#54c9c4" opacity=".12" filter="url(#soft)"/>
+  <ellipse cx="990" cy="50" rx="230" ry="125" fill="#9c9af0" opacity=".13" filter="url(#soft)"/>
+  <path d="M0 204 C180 184 280 234 450 211 S760 178 930 208 S1100 225 1200 197 V300 H0Z" fill="url(#waveA)"/>
+  <path d="M0 224 C180 197 300 253 480 228 S780 197 960 226 S1140 244 1200 219 V300 H0Z" fill="url(#waveB)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-120 5;0 0" dur="13s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 245 C160 223 320 270 500 246 S820 224 1000 248 S1140 262 1200 242 V300 H0Z" fill="#63c9d3" fill-opacity=".28">
+    <animateTransform attributeName="transform" type="translate" values="0 0;100 -4;0 0" dur="17s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 203 C180 183 280 233 450 210 S760 177 930 207 S1100 224 1200 196" fill="none" stroke="#a2f0e7" stroke-opacity=".46" stroke-width="1.5"/>
+  <text x="600" y="133" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing=".5" fill="#f5fbff">Ahmed Attia</text>
+  <rect x="514" y="153" width="172" height="2" rx="1" fill="url(#accent)" opacity=".9"/>
+  <text x="600" y="187" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing=".35" fill="#e0eff8">Junior Network Engineer | University Teaching Assistant</text>
+</g>
+<rect x="8.5" y="8.5" width="1183" height="283" rx="24" fill="none" stroke="url(#accent)" stroke-opacity=".52"/>
+</svg>
