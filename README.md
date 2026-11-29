@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&animation=fadeIn&color=0:0b1220,45:0e7490,100:6d28d9&text=Ahmed%20Attia&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Junior%20Network%20Engineer%20%7C%20University%20Teaching%20Assistant&descSize=18&descAlignY=64&descColor=bae6fd" alt="Ahmed Attia">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=200&animation=fadeIn&color=0:0b1220,50:0e7490,100:6d28d9&text=Ahmed%20Attia&fontColor=ffffff&fontSize=62&fontAlignY=40&desc=Junior%20Network%20Engineer%20%7C%20University%20Teaching%20Assistant&descSize=18&descAlignY=64&descColor=bae6fd" alt="Ahmed Attia">
 
 <br>
 
@@ -51,5 +51,3 @@ Packet Tracer, Active Directory, Linux CLI, Bash, Python, Java, SQL
 
 ahmed@attia:~$ _
 ```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:6d28d9,55:0e7490,100:0b1220" alt="">
