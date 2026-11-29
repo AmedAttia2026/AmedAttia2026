@@ -1,27 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
 <defs>
-  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10233b"/><stop offset=".55" stop-color="#15506a"/><stop offset="1" stop-color="#26356d"/></linearGradient>
-  <linearGradient id="waveA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#48d5d0" stop-opacity=".48"/><stop offset="1" stop-color="#3188a5" stop-opacity=".3"/></linearGradient>
-  <linearGradient id="waveB" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#67b8d7" stop-opacity=".36"/><stop offset="1" stop-color="#5969b8" stop-opacity=".38"/></linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#68e0d1"/><stop offset=".52" stop-color="#83cbe4"/><stop offset="1" stop-color="#a5a9f4"/></linearGradient>
-  <clipPath id="clip"><rect x="8" y="8" width="1184" height="284" rx="24"/></clipPath>
-  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070d1c"/><stop offset=".55" stop-color="#0d2a4a"/><stop offset="1" stop-color="#2a1668"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+<linearGradient id="tx" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfe3ff"/></linearGradient>
+<linearGradient id="pl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+<radialGradient id="g1" cx=".2" cy=".2" r=".6"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx=".85" cy=".9" r=".6"><stop offset="0" stop-color="#a855f7" stop-opacity=".45"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".35"/></linearGradient>
+<filter id="sh" x="-20%" y="-40%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+<filter id="gl" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="c"><rect x="14" y="10" width="1172" height="266" rx="26"/></clipPath>
 </defs>
-<g clip-path="url(#clip)">
-  <rect width="1200" height="300" fill="url(#sky)"/>
-  <ellipse cx="250" cy="65" rx="260" ry="125" fill="#54c9c4" opacity=".12" filter="url(#soft)"/>
-  <ellipse cx="990" cy="50" rx="230" ry="125" fill="#9c9af0" opacity=".13" filter="url(#soft)"/>
-  <path d="M0 204 C180 184 280 234 450 211 S760 178 930 208 S1100 225 1200 197 V300 H0Z" fill="url(#waveA)"/>
-  <path d="M0 224 C180 197 300 253 480 228 S780 197 960 226 S1140 244 1200 219 V300 H0Z" fill="url(#waveB)">
-    <animateTransform attributeName="transform" type="translate" values="0 0;-120 5;0 0" dur="13s" repeatCount="indefinite"/>
-  </path>
-  <path d="M0 245 C160 223 320 270 500 246 S820 224 1000 248 S1140 262 1200 242 V300 H0Z" fill="#63c9d3" fill-opacity=".28">
-    <animateTransform attributeName="transform" type="translate" values="0 0;100 -4;0 0" dur="17s" repeatCount="indefinite"/>
-  </path>
-  <path d="M0 203 C180 183 280 233 450 210 S760 177 930 207 S1100 224 1200 196" fill="none" stroke="#a2f0e7" stroke-opacity=".46" stroke-width="1.5"/>
-  <text x="600" y="133" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing=".5" fill="#f5fbff">Ahmed Attia</text>
-  <rect x="514" y="153" width="172" height="2" rx="1" fill="url(#accent)" opacity=".9"/>
-  <text x="600" y="187" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing=".35" fill="#e0eff8">Junior Network Engineer | University Teaching Assistant</text>
+<rect x="24" y="30" width="1152" height="262" rx="26" fill="#000" opacity=".45" filter="url(#sh)"/>
+<g clip-path="url(#c)">
+<rect x="0" y="0" width="1200" height="300" fill="url(#bg)"/>
+<rect width="1200" height="300" fill="url(#g1)"/><rect width="1200" height="300" fill="url(#g2)"/>
+<g stroke="#22d3ee" stroke-opacity=".16" stroke-width="1" fill="none">
+<path d="M0 205H1200M0 225H1200M0 250H1200M0 280H1200"/>
+<path d="M600 190L-300 300M600 190L-60 300M600 190L180 300M600 190L400 300M600 190L600 300M600 190L800 300M600 190L1020 300M600 190L1260 300M600 190L1500 300"/>
 </g>
-<rect x="8.5" y="8.5" width="1183" height="283" rx="24" fill="none" stroke="url(#accent)" stroke-opacity=".52"/>
+<rect y="190" width="1200" height="110" fill="url(#fl)"/>
+<g transform="translate(150 150) skewX(-14)"><rect x="-70" y="-60" width="120" height="120" rx="18" fill="url(#pl)" stroke="#22d3ee" stroke-opacity=".5"/><rect x="-40" y="-35" width="120" height="120" rx="18" fill="none" stroke="#6366f1" stroke-opacity=".55"/></g>
+<g transform="translate(1050 140) skewX(14)"><rect x="-50" y="-60" width="120" height="120" rx="18" fill="url(#pl)" stroke="#a855f7" stroke-opacity=".6"/><rect x="-80" y="-35" width="120" height="120" rx="18" fill="none" stroke="#22d3ee" stroke-opacity=".45"/></g>
+<rect x="0" y="0" width="1200" height="1" fill="#fff" opacity=".35"/>
+</g>
+<rect x="14.5" y="10.5" width="1171" height="265" rx="26" fill="none" stroke="url(#ac)" stroke-width="1.5" opacity=".8"/>
+<text x="600" y="156" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#000" opacity=".55" filter="url(#sh)">Ahmed Attia</text>
+<text x="604.9" y="150.7" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#0a1530">Ahmed Attia</text>
+<text x="604.2" y="149.6" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#0c1d3d">Ahmed Attia</text>
+<text x="603.5" y="148.5" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#0f2a52">Ahmed Attia</text>
+<text x="602.8" y="147.4" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#123865">Ahmed Attia</text>
+<text x="602.1" y="146.3" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#154777">Ahmed Attia</text>
+<text x="601.4" y="145.2" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#175688">Ahmed Attia</text>
+<text x="600.7" y="144.1" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#1a6599">Ahmed Attia</text>
+<text x="600" y="143" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="#22d3ee" opacity=".5" filter="url(#gl)">Ahmed Attia</text>
+<text x="600" y="143" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="72" font-weight="800" fill="url(#tx)">Ahmed Attia</text>
+<rect x="470" y="172" width="260" height="3" rx="1.5" fill="url(#ac)"/>
+<text x="600" y="214" font-family="'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle" font-size="23" font-weight="600" letter-spacing="1" fill="#cfe9ff">Junior Network Engineer | University Teaching Assistant</text>
 </svg>
