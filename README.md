@@ -85,7 +85,7 @@ ahmed@attia:~$ tail -n 3 now.log
 <br><br>
 <img src="cisco-strips.svg" width="100%" alt="Cisco skills and hands-on experience">
 <br><br>
-<img src="protocol-tiles.svg" width="100%" alt="Protocols: Static, RIP, OSPF, EIGRP, BGP, VLAN, 802.1Q, STP/RSTP, EtherChannel, HSRP, VRRP, GLBP, ACL, Port Security, DHCP Snooping, DAI, AAA, VPN, NAT/PAT, DHCP, DNS, Syslog, SNMP, NTP">
+<img src="protocol-tiles.svg" width="100%" alt="Networking protocols and features: routing, switching, resilience, security and services">
 <br><br>
 <img src="cisco-tile.svg" height="64" alt="Cisco">&nbsp;<img src="wireshark-tile.svg" height="64" alt="Wireshark">
 
