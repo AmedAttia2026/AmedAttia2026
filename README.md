@@ -4,9 +4,7 @@
 
 <br>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=%24+whoami+%E2%86%92+Ahmed+Attia;Junior+Network+Engineer;Teaching+Assistant+%C2%B7+Cisco+CLI+Labs;I+build+lab+networks%E2%80%A6;%E2%80%A6and+I+teach+people+how+to+configure+them;CCNA+%C2%B7+CyberOps+%C2%B7+CCNP+ENARSI+(in+progress)" alt="Typing animation">
-</a>
+<img src="hero-typing.svg" width="100%" alt="Junior Network Engineer, IT Specialist, Network Security Engineer, University Teaching Assistant">
 
 <br>
 <br>
@@ -81,9 +79,9 @@ ahmed@attia:~$ tail -n 3 now.log
 
 <sub><b>NETWORKING &amp; SECURITY</b></sub>
 <br><br>
-<img src="cert-badges.svg" width="100%" alt="Cisco certifications: CCNA 200-301, CCNA CyberOps, CCNA Security, CCNP R&amp;S, CCNP ENARSI (in progress)">
+<img src="cert-badges.svg" width="100%" alt="Certifications: CCNA 200-301, CCNP R&amp;S, CCNP ENARSI (in progress), CCNA Security, MCSA Windows Server, Red Hat (RHEL), Cisco CyberOps Associate, State-Sealed Recognition">
 <br>
-<sub>Completed through training courses. No proctored Cisco exam taken.</sub>
+<sub>Cisco tracks completed through training courses. No proctored Cisco exam taken.</sub>
 <br><br>
 <img src="cisco-strips.svg" width="100%" alt="Cisco skills and hands-on experience">
 <br><br>
