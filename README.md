@@ -4,7 +4,9 @@
 
 <br>
 
-`$ echo "I build lab networks, and I teach people how to configure them."`
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=%24+whoami+%E2%86%92+Ahmed+Attia;Junior+Network+Engineer;Teaching+Assistant+%C2%B7+Cisco+CLI+Labs;I+build+lab+networks%E2%80%A6;%E2%80%A6and+I+teach+people+how+to+configure+them;CCNA+%C2%B7+CyberOps+%C2%B7+CCNP+ENARSI+(in+progress)" alt="Typing animation">
+</a>
 
 <br>
 <br>
@@ -16,6 +18,12 @@
 <br>
 <img src="https://img.shields.io/badge/Red%20Hat%20SysAdmin%20I-ITI-ee0000?style=flat-square&logo=redhat&logoColor=white&labelColor=0b1220" alt="Red Hat">
 <img src="https://img.shields.io/badge/Linux-Ubuntu%20%7C%20Kali-0e7490?style=flat-square&logo=linux&logoColor=white&labelColor=0b1220" alt="Linux">
+
+<br>
+<br>
+
+<a href="https://ahmed-attia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ahmed--attia.vercel.app-0e7490?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1220" alt="Portfolio"></a>
+<a href="https://github.com/AmedAttia2026/NEXUS-Project-Showcase"><img src="https://img.shields.io/badge/Project-NEXUS-6d28d9?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1220" alt="NEXUS"></a>
 
 <br>
 <br>
@@ -56,92 +64,59 @@ ccnp-r&s/             ccnp-enarsi/          red-hat-sysadmin-1/
 (Cisco)               (in progress)         (ITI, Nov 2026)
 ```
 
-### Tech Stack
+```console
+ahmed@attia:~$ tail -n 3 now.log
+[learning]  CCNP Enterprise: Advanced Routing (ENARSI), Netacad
+[teaching]  CCNA R&S labs: VLANs, trunking, VTP, RIP, OSPF
+[building]  NEXUS, lab and exam management platform
+```
 
 <div align="center">
+
+<br>
+
+<img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0b1220,50:0e7490,100:6d28d9" alt="">
+
+<h3>Tech Stack</h3>
+
+<sub><b>NETWORKING &amp; SECURITY</b></sub>
+<br><br>
+<img src="cisco-tile.svg" height="64" alt="Cisco">&nbsp;<img src="wireshark-tile.svg" height="64" alt="Wireshark">
+<br>
+<sub>Static, RIP, OSPF, EIGRP, BGP &nbsp;·&nbsp; VLAN, 802.1Q, STP/RSTP, EtherChannel &nbsp;·&nbsp; HSRP, VRRP, GLBP<br>ACL, Port Security, DHCP Snooping, DAI, AAA, VPN &nbsp;·&nbsp; NAT/PAT, DHCP, DNS, Syslog, SNMP, NTP</sub>
+
+<br>
+<br>
+
+<sub><b>SYSTEMS</b></sub>
+<br><br>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,redhat,bash,windows&perline=8" height="64" alt="Linux, Ubuntu, Kali, Red Hat, Bash, Windows">
+<br>
+<sub>Windows Server &nbsp;·&nbsp; Active Directory &nbsp;·&nbsp; GPO</sub>
+
+<br>
+<br>
+
+<sub><b>PROGRAMMING</b></sub>
+<br><br>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,kotlin,dart,flutter,flask,js,html,css,mongodb,sqlite&perline=6" height="140" alt="Python, Java, C++, Kotlin, Dart, Flutter, Flask, JavaScript, HTML, CSS, MongoDB, SQLite">
+
+<br>
+<br>
+
+<sub><b>TOOLS</b></sub>
+<br><br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&perline=8" height="64" alt="Git, GitHub, VS Code, Android Studio">
+<br>
+<sub>Cisco Packet Tracer</sub>
+
+<br>
+<br>
 
 <img width="100%" height="2" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0b1220,50:0e7490,100:6d28d9" alt="">
 
 <br>
 
-<p><sub><b>ROUTING &amp; SWITCHING</b></sub></p>
-<p>
-<img src="https://img.shields.io/badge/Static%20Routing-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Static Routing">
-<img src="https://img.shields.io/badge/RIP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="RIP">
-<img src="https://img.shields.io/badge/OSPF-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="OSPF">
-<img src="https://img.shields.io/badge/EIGRP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="EIGRP">
-<img src="https://img.shields.io/badge/BGP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="BGP">
-<img src="https://img.shields.io/badge/VLAN-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="VLAN">
-<img src="https://img.shields.io/badge/SVI-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="SVI">
-<img src="https://img.shields.io/badge/802.1Q%20Trunking-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="802.1Q Trunking">
-<img src="https://img.shields.io/badge/Inter--VLAN%20Routing-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Inter-VLAN Routing">
-<img src="https://img.shields.io/badge/DTP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="DTP">
-<img src="https://img.shields.io/badge/VTP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="VTP">
-<img src="https://img.shields.io/badge/STP%2FRSTP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="STP/RSTP">
-<img src="https://img.shields.io/badge/EtherChannel-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="EtherChannel">
-</p>
-
-<br>
-
-<p><sub><b>SECURITY &amp; HIGH AVAILABILITY</b></sub></p>
-<p>
-<img src="https://img.shields.io/badge/ACL-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="ACL">
-<img src="https://img.shields.io/badge/Port%20Security-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Port Security">
-<img src="https://img.shields.io/badge/DHCP%20Snooping-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="DHCP Snooping">
-<img src="https://img.shields.io/badge/DAI-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="DAI">
-<img src="https://img.shields.io/badge/AAA-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="AAA">
-<img src="https://img.shields.io/badge/VPN-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="VPN">
-<img src="https://img.shields.io/badge/IDS%2FIPS-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="IDS/IPS">
-<img src="https://img.shields.io/badge/HSRP-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="HSRP">
-<img src="https://img.shields.io/badge/VRRP-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="VRRP">
-<img src="https://img.shields.io/badge/GLBP-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="GLBP">
-</p>
-
-<br>
-
-<p><sub><b>NETWORK SERVICES</b></sub></p>
-<p>
-<img src="https://img.shields.io/badge/NAT%2FPAT-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="NAT/PAT">
-<img src="https://img.shields.io/badge/DHCP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="DHCP">
-<img src="https://img.shields.io/badge/DNS-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="DNS">
-<img src="https://img.shields.io/badge/Syslog-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Syslog">
-<img src="https://img.shields.io/badge/SNMP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="SNMP">
-<img src="https://img.shields.io/badge/NTP-0e7490?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="NTP">
-</p>
-
-<br>
-
-<p><sub><b>SYSTEMS &amp; TOOLS</b></sub></p>
-<p>
-<img src="https://img.shields.io/badge/Windows%20Server-6d28d9?style=for-the-badge&labelColor=0b1220&logo=microsoft&logoColor=white" alt="Windows Server">
-<img src="https://img.shields.io/badge/Active%20Directory-6d28d9?style=for-the-badge&labelColor=0b1220&logo=microsoft&logoColor=white" alt="Active Directory">
-<img src="https://img.shields.io/badge/GPO-6d28d9?style=for-the-badge&labelColor=0b1220&logo=microsoft&logoColor=white" alt="GPO">
-<img src="https://img.shields.io/badge/Linux-6d28d9?style=for-the-badge&labelColor=0b1220&logo=linux&logoColor=white" alt="Linux">
-<img src="https://img.shields.io/badge/Red%20Hat-6d28d9?style=for-the-badge&labelColor=0b1220&logo=redhat&logoColor=white" alt="Red Hat">
-<img src="https://img.shields.io/badge/Ubuntu-6d28d9?style=for-the-badge&labelColor=0b1220&logo=ubuntu&logoColor=white" alt="Ubuntu">
-<img src="https://img.shields.io/badge/Kali-6d28d9?style=for-the-badge&labelColor=0b1220&logo=kalilinux&logoColor=white" alt="Kali">
-<img src="https://img.shields.io/badge/Bash-6d28d9?style=for-the-badge&labelColor=0b1220&logo=gnubash&logoColor=white" alt="Bash">
-<img src="https://img.shields.io/badge/Packet%20Tracer-6d28d9?style=for-the-badge&labelColor=0b1220&logo=cisco&logoColor=white" alt="Packet Tracer">
-<img src="https://img.shields.io/badge/Wireshark-6d28d9?style=for-the-badge&labelColor=0b1220&logo=wireshark&logoColor=white" alt="Wireshark">
-<img src="https://img.shields.io/badge/Git-6d28d9?style=for-the-badge&labelColor=0b1220&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-6d28d9?style=for-the-badge&labelColor=0b1220&logo=github&logoColor=white" alt="GitHub">
-</p>
-
-<br>
-
-<p><sub><b>PROGRAMMING</b></sub></p>
-<p>
-<img src="https://img.shields.io/badge/Python-0e7490?style=for-the-badge&labelColor=0b1220&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-0e7490?style=for-the-badge&labelColor=0b1220&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/C%2FC%2B%2B-0e7490?style=for-the-badge&labelColor=0b1220&logo=cplusplus&logoColor=white" alt="C/C++">
-<img src="https://img.shields.io/badge/SQL-0e7490?style=for-the-badge&labelColor=0b1220" alt="SQL">
-<img src="https://img.shields.io/badge/Flutter-0e7490?style=for-the-badge&labelColor=0b1220&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/Kotlin-0e7490?style=for-the-badge&labelColor=0b1220&logo=kotlin&logoColor=white" alt="Kotlin">
-<img src="https://img.shields.io/badge/HTML-0e7490?style=for-the-badge&labelColor=0b1220&logo=html5&logoColor=white" alt="HTML">
-<img src="https://img.shields.io/badge/CSS-0e7490?style=for-the-badge&labelColor=0b1220&logo=css3&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/JavaScript-0e7490?style=for-the-badge&labelColor=0b1220&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/Flask-0e7490?style=for-the-badge&labelColor=0b1220&logo=flask&logoColor=white" alt="Flask">
-<img src="https://img.shields.io/badge/MongoDB-0e7490?style=for-the-badge&labelColor=0b1220&logo=mongodb&logoColor=white" alt="MongoDB">
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:0e7490,100:6d28d9&height=90&section=footer" width="100%" alt="">
 
 </div>
