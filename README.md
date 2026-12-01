@@ -71,6 +71,34 @@ ahmed@attia:~$ tail -n 3 now.log
 [building]  NEXUS, lab and exam management platform
 ```
 
+### Cisco & Certifications
+
+| Track | Status |
+|---|---|
+| CCNA 200-301 | Completed (self-study) |
+| CCNA CyberOps Associate | Completed, 2026 (Cisco Networking Academy x NTI) |
+| CCNA Security | Trained |
+| CCNP Routing & Switching | Completed |
+| CCNP Enterprise: Advanced Routing (ENARSI) | In progress (Netacad) |
+
+<sub>Completed through training courses. No proctored Cisco exam taken.</sub>
+
+```console
+ahmed@attia:~$ cat cisco-skills.txt
+Routing     Static, RIP, OSPF (multi-area), EIGRP, BGP
+Switching   VLANs, SVI, 802.1Q trunking, DTP, STP/RSTP, EtherChannel (LACP/PAgP), VTP
+Resilience  HSRP, VRRP, GLBP, redundant gateways
+Security    ACLs, Port Security, DHCP Snooping, DAI, AAA, VPN, IDS/IPS
+Services    NAT/PAT, DHCP, DNS, Syslog, SNMP, NTP, troubleshooting
+
+ahmed@attia:~$ cat cisco-in-practice.txt
+Teaching    lead hands-on Cisco CLI labs (routing, switching, VLANs,
+            troubleshooting), Oct 2026 to present
+Deployed    6 labs, 120 PCs, 3 Cisco routers, 38 switches: router-on-a-stick,
+            multi-area OSPF, PortFast/UplinkFast, Port Security,
+            DHCP Snooping, DAI, extended ACLs
+```
+
 <div align="center">
 
 <br>
