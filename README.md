@@ -87,7 +87,7 @@ ahmed@attia:~$ tail -n 3 now.log
 <br><br>
 <img src="protocol-tiles.svg" width="100%" alt="Networking protocols and features: routing, switching, resilience, security and services">
 <br><br>
-<img src="cisco-tile.svg" height="64" alt="Cisco">&nbsp;<img src="wireshark-tile.svg" height="64" alt="Wireshark">
+<img src="network-art.svg" width="100%" alt="Network topology illustration: routers, switches and PCs with moving packets">
 
 <br>
 <br>
