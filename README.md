@@ -71,34 +71,6 @@ ahmed@attia:~$ tail -n 3 now.log
 [building]  NEXUS, lab and exam management platform
 ```
 
-### Cisco & Certifications
-
-| Track | Status |
-|---|---|
-| CCNA 200-301 | Completed (self-study) |
-| CCNA CyberOps Associate | Completed, 2026 (Cisco Networking Academy x NTI) |
-| CCNA Security | Trained |
-| CCNP Routing & Switching | Completed |
-| CCNP Enterprise: Advanced Routing (ENARSI) | In progress (Netacad) |
-
-<sub>Completed through training courses. No proctored Cisco exam taken.</sub>
-
-```console
-ahmed@attia:~$ cat cisco-skills.txt
-Routing     Static, RIP, OSPF (multi-area), EIGRP, BGP
-Switching   VLANs, SVI, 802.1Q trunking, DTP, STP/RSTP, EtherChannel (LACP/PAgP), VTP
-Resilience  HSRP, VRRP, GLBP, redundant gateways
-Security    ACLs, Port Security, DHCP Snooping, DAI, AAA, VPN, IDS/IPS
-Services    NAT/PAT, DHCP, DNS, Syslog, SNMP, NTP, troubleshooting
-
-ahmed@attia:~$ cat cisco-in-practice.txt
-Teaching    lead hands-on Cisco CLI labs (routing, switching, VLANs,
-            troubleshooting), Oct 2026 to present
-Deployed    6 labs, 120 PCs, 3 Cisco routers, 38 switches: router-on-a-stick,
-            multi-area OSPF, PortFast/UplinkFast, Port Security,
-            DHCP Snooping, DAI, extended ACLs
-```
-
 <div align="center">
 
 <br>
@@ -109,9 +81,15 @@ Deployed    6 labs, 120 PCs, 3 Cisco routers, 38 switches: router-on-a-stick,
 
 <sub><b>NETWORKING &amp; SECURITY</b></sub>
 <br><br>
-<img src="cisco-tile.svg" height="64" alt="Cisco">&nbsp;<img src="wireshark-tile.svg" height="64" alt="Wireshark">
+<img src="cert-badges.svg" width="100%" alt="Cisco certifications: CCNA 200-301, CCNA CyberOps, CCNA Security, CCNP R&amp;S, CCNP ENARSI (in progress)">
 <br>
-<sub>Static, RIP, OSPF, EIGRP, BGP &nbsp;·&nbsp; VLAN, 802.1Q, STP/RSTP, EtherChannel &nbsp;·&nbsp; HSRP, VRRP, GLBP<br>ACL, Port Security, DHCP Snooping, DAI, AAA, VPN &nbsp;·&nbsp; NAT/PAT, DHCP, DNS, Syslog, SNMP, NTP</sub>
+<sub>Completed through training courses. No proctored Cisco exam taken.</sub>
+<br><br>
+<img src="cisco-strips.svg" width="100%" alt="Cisco skills and hands-on experience">
+<br><br>
+<img src="protocol-tiles.svg" width="100%" alt="Protocols: Static, RIP, OSPF, EIGRP, BGP, VLAN, 802.1Q, STP/RSTP, EtherChannel, HSRP, VRRP, GLBP, ACL, Port Security, DHCP Snooping, DAI, AAA, VPN, NAT/PAT, DHCP, DNS, Syslog, SNMP, NTP">
+<br><br>
+<img src="cisco-tile.svg" height="64" alt="Cisco">&nbsp;<img src="wireshark-tile.svg" height="64" alt="Wireshark">
 
 <br>
 <br>
