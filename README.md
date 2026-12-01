@@ -87,7 +87,7 @@ ahmed@attia:~$ tail -n 3 now.log
 <br><br>
 <img src="protocol-tiles.svg" width="100%" alt="Networking protocols and features: routing, switching, resilience, security and services">
 <br><br>
-<img src="network-art.svg" width="100%" alt="Network topology illustration: routers, switches and PCs with moving packets">
+<div align="right"><img src="protocol-visuals.svg" width="64%" alt="Protocol diagrams: OSPF areas, VLAN trunking, spanning tree, redundant gateways (HSRP, VRRP, GLBP)"></div>
 
 <br>
 <br>
